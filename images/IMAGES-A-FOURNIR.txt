@@ -1,0 +1,24 @@
+IMAGES NÉCESSAIRES POUR LE SITE
+================================
+
+Placez les fichiers suivants dans ce dossier /images/ :
+
+1. osteopathe-la-chapelle-sur-erdre-marie-lecomte.webp
+   → Portrait ostéopathe femme, blouse blanche, fond neutre
+   → Format : WebP, dimensions recommandées : 520x620px
+   → Utilisée dans le hero banner (fetchpriority="high", pas de lazy)
+
+2. cabinet-osteopathe-chapelle-erdre.jpg
+   → Salle de soins, table de massage, lumière naturelle
+   → Format : JPEG
+   → Utilisée dans le Schema JSON-LD et Open Graph
+
+3. osteopathe-domicile-chapelle-erdre.webp
+   → Ostéopathe à domicile, patient ou nourrisson
+   → Format : WebP, dimensions recommandées : 600x500px
+   → Utilisée dans la section "Zones desservies" (loading="lazy")
+
+4. avis-patient-osteopathe-chapelle.webp
+   → Avatar neutre pour les avis patients
+   → Format : WebP, dimensions recommandées : 60x60px
+   → Utilisée dans la section "Avis" (loading="lazy")
