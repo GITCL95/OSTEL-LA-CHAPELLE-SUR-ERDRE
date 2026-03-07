@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# Redirection non-www vers www (301)
+RewriteCond %{HTTP_HOST} ^osteopathe-la-chapelle-sur-erdre\.fr$ [NC]
+RewriteRule ^(.*)$ https://www.osteopathe-la-chapelle-sur-erdre.fr/$1 [R=301,L]
+
+# Forcer HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
