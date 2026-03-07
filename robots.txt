@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.osteopathe-la-chapelle-sur-erdre.fr/sitemap.xml
