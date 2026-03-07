@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "osteopathe-la-chapelle-sur-erdre.fr" }],
+      "destination": "https://www.osteopathe-la-chapelle-sur-erdre.fr/$1",
+      "permanent": true
+    }
+  ]
+}
